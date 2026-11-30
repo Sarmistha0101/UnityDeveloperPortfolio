@@ -462,16 +462,11 @@ section h2 {
     color: #cbd5e1;
 }
 
-/* =========================
-   11. CERTIFICATIONS
-========================= */
 
-.sub-heading {
-    color: #f8fafc;
-    font-size: 22px;
-    text-align: center;
-    margin: 35px 0 25px;
-}
+
+/* =========================
+   CERTIFICATIONS - BLUE THEME
+========================= */
 
 .certification-list {
     display: grid;
@@ -481,68 +476,65 @@ section h2 {
     margin: 0 auto 40px;
 }
 
-.certification-card {
-    background-color: #1e293b;
-    padding: 22px;
-    border: 1px solid #334155;
-    border-left: 4px solid #38bdf8;
-    border-radius: 8px;
-    transition: 0.3s;
-}
+/* Apply the same blue design to every certificate */
 
-.certification-card:hover {
-    transform: translateY(-5px);
-    border-color: #38bdf8;
-}
-
-.certification-card h3 {
-    color: #38bdf8;
-    font-size: 17px;
-    margin-bottom: 8px;
-}
-
-.certification-card p {
-    color: #cbd5e1;
-    font-size: 14px;
-}
-
-<<<<<<< HEAD
-
-/* DEVOPS CERTIFICATE - MATCH EXISTING CARDS */
-
+.certification-card,
 .certificate-item {
-    background-color: #1e293b;
+    background: linear-gradient(135deg, #172554, #1e3a5f) !important;
     padding: 22px;
-    border: 1px solid #334155;
-    border-left: 4px solid #38bdf8;
-    border-radius: 8px;
-    margin: 0;
+    border: 1px solid #2563eb !important;
+    border-left: 5px solid #38bdf8 !important;
+    border-radius: 12px;
     box-sizing: border-box;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
+.certification-card:hover,
 .certificate-item:hover {
-    transform: translateY(-5px);
-    border-color: #38bdf8;
+    transform: translateY(-6px);
+    background: linear-gradient(135deg, #1e3a8a, #164e63) !important;
+    border-color: #38bdf8 !important;
+    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.2);
 }
 
+/* Certificate titles */
+
+.certification-card h3,
 .certificate-item h3 {
-    color: #38bdf8;
+    color: #7dd3fc !important;
     font-size: 17px;
     margin-bottom: 8px;
 }
 
+/* Certificate descriptions */
+
+.certification-card p,
 .certificate-item p {
-    color: #cbd5e1;
+    color: #dbeafe !important;
     font-size: 14px;
     margin-bottom: 5px;
-    line-height: normal;
+    line-height: 1.7;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+    .certification-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+    .certification-list {
+        grid-template-columns: 1fr;
+    }
 }
 
 
 
-=======
->>>>>>> origin/main
 /* =========================
    12. CONTACT SECTION
 ========================= */
@@ -739,7 +731,6 @@ footer p {
     #network-bg {
         display: none;
     }
-<<<<<<< HEAD
 }
 
 /* =========================================
@@ -1208,6 +1199,3 @@ section:not(#home) a:hover {
     }
 
 }
-=======
-}
->>>>>>> origin/main
