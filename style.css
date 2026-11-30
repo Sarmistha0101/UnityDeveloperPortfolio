@@ -506,6 +506,7 @@ section h2 {
     font-size: 14px;
 }
 
+<<<<<<< HEAD
 
 /* DEVOPS CERTIFICATE - MATCH EXISTING CARDS */
 
@@ -540,6 +541,8 @@ section h2 {
 
 
 
+=======
+>>>>>>> origin/main
 /* =========================
    12. CONTACT SECTION
 ========================= */
@@ -736,6 +739,7 @@ footer p {
     #network-bg {
         display: none;
     }
+<<<<<<< HEAD
 }
 
 /* =========================================
@@ -1204,3 +1208,6 @@ section:not(#home) a:hover {
     }
 
 }
+=======
+}
+>>>>>>> origin/main
